@@ -7,5 +7,5 @@ app=FastAPI()
 
 def get_messages():
     return {
-        "message":"sucessfully fetched!."
+        "message":"sucessfully fetched all !.."
     }
